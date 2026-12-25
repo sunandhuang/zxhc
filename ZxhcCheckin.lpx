@@ -1,0 +1,13 @@
+#!name = 智行火车票积分签到
+#!desc = 每天 8:05 用本地保存的凭证自动签到并通知积分余额。凭证由「智行火车票获取凭证」插件保存, 本插件不抓包不解密。
+#!author = Muse
+#!loon_version = 3.5.1(983)
+#!date = 2026-12-26
+#!tag = 签到,智行
+#!type = normal
+
+[Argument]
+enabled = switch,true,type=boolean,tag=启用
+
+[Script]
+cron "5 8 * * *" then script("https://raw.githubusercontent.com/sunandhuang/zxhc/main/zxhc.js") with tag="智行火车票积分签到", timeout=60, enable=${enabled}
