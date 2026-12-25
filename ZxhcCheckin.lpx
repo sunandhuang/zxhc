@@ -6,8 +6,5 @@
 #!tag = 签到,智行
 #!type = normal
 
-[Argument]
-enabled = switch,true,type=boolean,tag=启用
-
 [Script]
-cron "5 8 * * *" then script("https://raw.githubusercontent.com/sunandhuang/zxhc/main/zxhc.js") with tag="智行火车票积分签到", timeout=60, enable=${enabled}
+cron "5 8 * * *" then script("https://raw.githubusercontent.com/sunandhuang/zxhc/main/zxhc.js") with tag="智行火车票积分签到", timeout=60
